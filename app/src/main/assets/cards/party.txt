@@ -1,0 +1,319 @@
+en: Who is most likely to survive a zombie apocalypse?
+pt: Quem é o mais provável de sobreviver a um apocalipse zombie?
+es: ¿Quién es más probable que sobreviva a un apocalipsis zombi?
+
+en: Who is most likely to become famous by accident?
+pt: Quem é o mais provável de ganhar fama por acidente?
+es: ¿Quién es más probable que consiga la fama por accidente?
+
+en: Who is most likely to win the lottery and lose the ticket?
+pt: Quem é o mais provável de ganhar a lotaria e perder o bilhete?
+es: ¿Quién es más probable que le toque la lotería y pierda el décimo?
+
+en: Who is most likely to go viral with a dance video?
+pt: Quem é o mais provável de tornar-se viral com um vídeo a dançar?
+es: ¿Quién es más probable que se haga viral con un vídeo bailando?
+
+en: Who is most likely to run away with the circus?
+pt: Quem é o mais provável de fugir com um circo?
+es: ¿Quién es más probable que se escape con un circo?
+
+en: Who is most likely to befriend aliens?
+pt: Quem é o mais provável de fazer amizade com extraterrestres?
+es: ¿Quién es más probable que haga amistad con unos extraterrestres?
+
+en: Who is most likely to live happily on a desert island?
+pt: Quem é o mais provável de viver feliz numa ilha deserta?
+es: ¿Quién es más probable que viva feliz en una isla desierta?
+
+en: Who is most likely to get into the VIP area without an invitation?
+pt: Quem é o mais provável de conseguir entrar na zona VIP sem convite?
+es: ¿Quién es más probable que consiga entrar en la zona VIP sin invitación?
+
+en: Who is most likely to take part in a reality show?
+pt: Quem é o mais provável de entrar num reality show?
+es: ¿Quién es más probable que participe en un reality show?
+
+en: Who is most likely to win a pizza-eating contest?
+pt: Quem é o mais provável de ganhar um concurso de comer pizza?
+es: ¿Quién es más probable que gane un concurso de comer pizza?
+
+en: Who is most likely to adopt ten cats?
+pt: Quem é o mais provável de adotar dez gatos?
+es: ¿Quién es más probable que adopte diez gatos?
+
+en: Who is most likely to travel round the world with a backpack and no plan?
+pt: Quem é o mais provável de dar a volta ao mundo de mochila às costas e sem plano?
+es: ¿Quién es más probable que dé la vuelta al mundo con una mochila y sin ningún plan?
+
+en: Who is most likely to be secretly working as a spy?
+pt: Quem é o mais provável de trabalhar em segredo para os serviços secretos?
+es: ¿Quién es más probable que trabaje en secreto para los servicios de inteligencia?
+
+en: Who is most likely to last a week without their phone?
+pt: Quem é o mais provável de aguentar uma semana sem telemóvel?
+es: ¿Quién es más probable que aguante una semana sin móvil?
+
+en: Who is most likely to start a band at 60?
+pt: Quem é o mais provável de formar uma banda aos 60 anos?
+es: ¿Quién es más probable que monte un grupo de música a los 60?
+
+en: Who is most likely to get lost in IKEA for a whole day?
+pt: Quem é o mais provável de perder-se no IKEA durante um dia inteiro?
+es: ¿Quién es más probable que se pierda en IKEA durante un día entero?
+
+en: Who is most likely to open a restaurant that only serves toasties?
+pt: Quem é o mais provável de abrir um restaurante só de tostas?
+es: ¿Quién es más probable que abra un restaurante que solo sirva sándwiches?
+
+en: Who is most likely to chat to a celebrity without recognising them?
+pt: Quem é o mais provável de conversar com uma celebridade sem a reconhecer?
+es: ¿Quién es más probable que hable con una persona famosa sin reconocerla?
+
+en: Who is most likely to be the first to volunteer for a trip to Mars?
+pt: Quem é o mais provável de ser a primeira pessoa a oferecer-se para ir a Marte?
+es: ¿Quién es más probable que sea la primera persona en apuntarse a un viaje a Marte?
+
+en: Who is most likely to turn a hobby into a million-pound business?
+pt: Quem é o mais provável de transformar um passatempo num negócio milionário?
+es: ¿Quién es más probable que convierta un hobby en un negocio millonario?
+
+en: Who is most likely to set off the fire alarm while cooking?
+pt: Quem é o mais provável de fazer disparar o alarme de incêndio a cozinhar?
+es: ¿Quién es más probable que haga saltar la alarma de incendios cocinando?
+
+en: Who is most likely to sleep through a whole thunderstorm?
+pt: Quem é o mais provável de dormir durante uma trovoada inteira sem acordar?
+es: ¿Quién es más probable que duerma durante toda una tormenta sin despertarse?
+
+en: Who is most likely to win an Oscar?
+pt: Quem é o mais provável de ganhar um Óscar?
+es: ¿Quién es más probable que gane un Óscar?
+
+en: Who is most likely to get told off in a museum for touching the art?
+pt: Quem é o mais provável de levar um raspanete num museu por tocar numa obra de arte?
+es: ¿Quién es más probable que se lleve una bronca en un museo por tocar una obra de arte?
+
+en: Who is most likely to survive a week in the jungle?
+pt: Quem é o mais provável de sobreviver uma semana no meio da selva?
+es: ¿Quién es más probable que sobreviva una semana en plena selva?
+
+en: Who is most likely to end up running a marathon without meaning to?
+pt: Quem é o mais provável de acabar a correr uma maratona sem querer?
+es: ¿Quién es más probable que acabe corriendo una maratón sin querer?
+
+en: Who is most likely to invent something useless that sells millions?
+pt: Quem é o mais provável de inventar uma coisa inútil que vende milhões?
+es: ¿Quién es más probable que invente algo inútil que venda millones?
+
+en: Who is most likely to compete in a cooking show on TV?
+pt: Quem é o mais provável de participar num concurso de culinária na televisão?
+es: ¿Quién es más probable que participe en un concurso de cocina en la tele?
+
+en: Who is most likely to have a hidden talent nobody knows about?
+pt: Quem é o mais provável de ter um talento escondido que ninguém conhece?
+es: ¿Quién es más probable que tenga un talento oculto que nadie conoce?
+
+en: Who is most likely to move to another country on a whim?
+pt: Quem é o mais provável de mudar-se para outro país por impulso?
+es: ¿Quién es más probable que se mude a otro país por impulso?
+
+en: Who is most likely to talk their way out of a parking ticket?
+pt: Quem é o mais provável de livrar-se de uma multa de estacionamento só com conversa?
+es: ¿Quién es más probable que se libre de una multa de aparcamiento solo con labia?
+
+en: Who is most likely to travel back in time just to unsend a text?
+pt: Quem é o mais provável de viajar no tempo só para não enviar uma mensagem?
+es: ¿Quién es más probable que viaje en el tiempo solo para no enviar un mensaje?
+
+en: Who is most likely to open a guesthouse in the countryside?
+pt: Quem é o mais provável de abrir uma casa de turismo rural?
+es: ¿Quién es más probable que abra una casa rural?
+
+en: Who is most likely to get the group out of a forest after getting lost?
+pt: Quem é o mais provável de guiar o grupo para fora de uma floresta depois de se perderem?
+es: ¿Quién es más probable que saque al grupo de un bosque después de perderse?
+
+en: Who is most likely to be the last one found in hide-and-seek?
+pt: Quem é o mais provável de ser a última pessoa a ser encontrada nas escondidas?
+es: ¿Quién es más probable que sea la última persona en ser encontrada jugando al escondite?
+
+en: Who is most likely to end up at the wedding of someone they met that day?
+pt: Quem é o mais provável de ir ao casamento de alguém que conheceu nesse mesmo dia?
+es: ¿Quién es más probable que vaya a la boda de alguien a quien ha conocido ese mismo día?
+
+en: Who is most likely to become an influencer in a really strange niche?
+pt: Quem é o mais provável de tornar-se influencer de um nicho muito estranho?
+es: ¿Quién es más probable que se haga influencer de un nicho rarísimo?
+
+en: Who is most likely to haggle in a luxury shop?
+pt: Quem é o mais provável de regatear o preço numa loja de luxo?
+es: ¿Quién es más probable que regatee en una tienda de lujo?
+
+en: Who is most likely to sneak into a celebrity wedding?
+pt: Quem é o mais provável de entrar sem convite no casamento de uma celebridade?
+es: ¿Quién es más probable que se cuele en la boda de una persona famosa?
+
+en: Who is most likely to land a plane in an emergency?
+pt: Quem é o mais provável de conseguir aterrar um avião numa emergência?
+es: ¿Quién es más probable que consiga aterrizar un avión en una emergencia?
+
+en: Who is most likely to win a staring contest against a cat?
+pt: Quem é o mais provável de ganhar a um gato no jogo de quem pisca primeiro?
+es: ¿Quién es más probable que le gane a un gato a ver quién parpadea primero?
+
+en: Who is most likely to save humanity in a sci-fi film?
+pt: Quem é o mais provável de salvar a humanidade num filme de ficção científica?
+es: ¿Quién es más probable que salve a la humanidad en una peli de ciencia ficción?
+
+en: Who is most likely to build a house with their own hands?
+pt: Quem é o mais provável de construir uma casa com as próprias mãos?
+es: ¿Quién es más probable que construya una casa con sus propias manos?
+
+en: Who is most likely to try the strangest food on a trip and love it?
+pt: Quem é o mais provável de provar a comida mais estranha numa viagem e adorar?
+es: ¿Quién es más probable que pruebe la comida más rara en un viaje y le encante?
+
+en: Who is most likely to become the voice of a cartoon character?
+pt: Quem é o mais provável de dar voz a uma personagem de desenhos animados?
+es: ¿Quién es más probable que ponga voz a un personaje de dibujos animados?
+
+en: Who is most likely to speak five languages fluently?
+pt: Quem é o mais provável de falar cinco línguas fluentemente?
+es: ¿Quién es más probable que hable cinco idiomas con soltura?
+
+en: Who is most likely to come back from holiday with a new pet?
+pt: Quem é o mais provável de voltar das férias com um animal de estimação novo?
+es: ¿Quién es más probable que vuelva de vacaciones con una mascota nueva?
+
+en: Who is most likely to scream on a ghost train?
+pt: Quem é o mais provável de gritar no comboio fantasma?
+es: ¿Quién es más probable que grite en el tren de la bruja?
+
+en: Who is most likely to go to the Olympics in a really odd sport?
+pt: Quem é o mais provável de ir aos Jogos Olímpicos numa modalidade muito esquisita?
+es: ¿Quién es más probable que vaya a los Juegos Olímpicos en un deporte rarísimo?
+
+en: Who is most likely to accept any dare for a bet?
+pt: Quem é o mais provável de aceitar qualquer desafio por causa de uma aposta?
+es: ¿Quién es más probable que acepte cualquier reto por una apuesta?
+
+en: Who is most likely to write a bestseller?
+pt: Quem é o mais provável de escrever um best-seller?
+es: ¿Quién es más probable que escriba un superventas?
+
+en: Who is most likely to break a world record in something useless?
+pt: Quem é o mais provável de bater um recorde mundial numa coisa inútil?
+es: ¿Quién es más probable que bata un récord mundial en algo inútil?
+
+en: Who is most likely to buy a boat online by mistake?
+pt: Quem é o mais provável de comprar um barco na internet sem querer?
+es: ¿Quién es más probable que se compre un barco por internet sin querer?
+
+en: Who is most likely to be on the news for something absurd?
+pt: Quem é o mais provável de aparecer no telejornal por uma razão absurda?
+es: ¿Quién es más probable que salga en las noticias por algo absurdo?
+
+en: Who is most likely to survive in the Middle Ages?
+pt: Quem é o mais provável de sobreviver na Idade Média?
+es: ¿Quién es más probable que sobreviva en la Edad Media?
+
+en: Who is most likely to tame a wild animal?
+pt: Quem é o mais provável de domar um animal selvagem?
+es: ¿Quién es más probable que dome a un animal salvaje?
+
+en: Who is most likely to captain a pirate ship?
+pt: Quem é o mais provável de comandar um navio pirata?
+es: ¿Quién es más probable que capitanee un barco pirata?
+
+en: Who is most likely to be the first to walk into a haunted house?
+pt: Quem é o mais provável de ser a primeira pessoa a entrar numa casa assombrada?
+es: ¿Quién es más probable que sea la primera persona en entrar en una casa encantada?
+
+en: Who is most likely to live in a camper van for a year?
+pt: Quem é o mais provável de viver numa autocaravana durante um ano?
+es: ¿Quién es más probable que viva en una furgoneta camper durante un año?
+
+en: Who is most likely to do a bungee jump?
+pt: Quem é o mais provável de fazer bungee jumping?
+es: ¿Quién es más probable que haga puenting?
+
+en: Who is most likely to freeze on the first question of a TV quiz show?
+pt: Quem é o mais provável de bloquear na primeira pergunta de um concurso da televisão?
+es: ¿Quién es más probable que se quede en blanco en la primera pregunta de un concurso de la tele?
+
+en: Who is most likely to join a flash mob in the middle of the street?
+pt: Quem é o mais provável de participar num flash mob no meio da rua?
+es: ¿Quién es más probable que participe en un flashmob en plena calle?
+
+en: Who is most likely to accidentally send a message to the whole company?
+pt: Quem é o mais provável de enviar sem querer uma mensagem para a empresa inteira?
+es: ¿Quién es más probable que envíe sin querer un mensaje a toda la empresa?
+
+en: Who is most likely to invent a new sport?
+pt: Quem é o mais provável de inventar um desporto novo?
+es: ¿Quién es más probable que invente un deporte nuevo?
+
+en: Who is most likely to do the dangerous stunts in an action film?
+pt: Quem é o mais provável de fazer as cenas perigosas de um filme de ação?
+es: ¿Quién es más probable que ruede las escenas peligrosas de una película de acción?
+
+en: Who is most likely to come back from a trip with a new best friend?
+pt: Quem é o mais provável de voltar de uma viagem com um novo melhor amigo?
+es: ¿Quién es más probable que vuelva de un viaje con un nuevo mejor amigo?
+
+en: Who is most likely to win at poker without giving anything away?
+pt: Quem é o mais provável de ganhar ao póquer sem deixar transparecer nada?
+es: ¿Quién es más probable que gane al póquer sin que se le note nada?
+
+en: Who is most likely to get invited to a royal wedding?
+pt: Quem é o mais provável de receber um convite para um casamento real?
+es: ¿Quién es más probable que reciba una invitación para una boda real?
+
+en: Who is most likely to climb Everest?
+pt: Quem é o mais provável de subir ao Evereste?
+es: ¿Quién es más probable que suba al Everest?
+
+en: Who is most likely to live in a treehouse?
+pt: Quem é o mais provável de viver numa casa na árvore?
+es: ¿Quién es más probable que viva en una casa en un árbol?
+
+en: Who is most likely to argue with the GPS and be right?
+pt: Quem é o mais provável de discutir com o GPS e ter razão?
+es: ¿Quién es más probable que discuta con el GPS y tenga razón?
+
+en: Who is most likely to spend a secret night in a museum?
+pt: Quem é o mais provável de passar uma noite num museu às escondidas?
+es: ¿Quién es más probable que pase una noche en un museo a escondidas?
+
+en: Who is most likely to start dancing in the middle of the supermarket?
+pt: Quem é o mais provável de começar a dançar no meio do supermercado?
+es: ¿Quién es más probable que se ponga a bailar en mitad del supermercado?
+
+en: Who is most likely to star in a TV advert?
+pt: Quem é o mais provável de entrar num anúncio de televisão?
+es: ¿Quién es más probable que salga en un anuncio de la tele?
+
+en: Who is most likely to teach a parrot to say something embarrassing?
+pt: Quem é o mais provável de ensinar um papagaio a dizer uma coisa embaraçosa?
+es: ¿Quién es más probable que enseñe a un loro a decir algo vergonzoso?
+
+en: Who is most likely to play video games professionally?
+pt: Quem é o mais provável de jogar videojogos profissionalmente?
+es: ¿Quién es más probable que juegue a videojuegos de forma profesional?
+
+en: Who is most likely to find buried treasure?
+pt: Quem é o mais provável de encontrar um tesouro enterrado?
+es: ¿Quién es más probable que encuentre un tesoro enterrado?
+
+en: Who is most likely to present a TV show?
+pt: Quem é o mais provável de apresentar um programa de televisão?
+es: ¿Quién es más probable que presente un programa de televisión?
+
+en: Who is most likely to spend hours in a broken lift with a celebrity?
+pt: Quem é o mais provável de passar horas num elevador avariado com uma celebridade?
+es: ¿Quién es más probable que pase horas en un ascensor averiado con una persona famosa?
+
+en: Who is most likely to swap lives with a stranger for a week?
+pt: Quem é o mais provável de trocar de vida com um desconhecido durante uma semana?
+es: ¿Quién es más probable que cambie su vida por la de un desconocido durante una semana?

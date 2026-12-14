@@ -1,0 +1,319 @@
+en: Who is most likely to fall asleep at the cinema?
+pt: Quem é o mais provável de adormecer no cinema?
+es: ¿Quién es más probable que se duerma en el cine?
+
+en: Who is most likely to reply to a message three days later?
+pt: Quem é o mais provável de responder a uma mensagem três dias depois?
+es: ¿Quién es más probable que conteste a un mensaje tres días después?
+
+en: Who is most likely to arrive late to their own birthday party?
+pt: Quem é o mais provável de chegar tarde à própria festa de anos?
+es: ¿Quién es más probable que llegue tarde a su propia fiesta de cumpleaños?
+
+en: Who is most likely to have more than 50 tabs open in their browser?
+pt: Quem é o mais provável de ter mais de 50 separadores abertos no browser?
+es: ¿Quién es más probable que tenga más de 50 pestañas abiertas en el navegador?
+
+en: Who is most likely to hit snooze five times every morning?
+pt: Quem é o mais provável de adiar o despertador cinco vezes todas as manhãs?
+es: ¿Quién es más probable que posponga la alarma cinco veces cada mañana?
+
+en: Who is most likely to know every word of a 90s pop song?
+pt: Quem é o mais provável de saber de cor a letra inteira de uma música pop dos anos 90?
+es: ¿Quién es más probable que se sepa de memoria la letra entera de una canción pop de los 90?
+
+en: Who is most likely to eat the last biscuit and say nothing?
+pt: Quem é o mais provável de comer a última bolacha sem dizer nada?
+es: ¿Quién es más probable que se coma la última galleta sin decir nada?
+
+en: Who is most likely to talk to their plants?
+pt: Quem é o mais provável de falar com as plantas?
+es: ¿Quién es más probable que hable con sus plantas?
+
+en: Who is most likely to take a photo of their food before eating it?
+pt: Quem é o mais provável de tirar uma fotografia à comida antes de comer?
+es: ¿Quién es más probable que haga una foto a la comida antes de comer?
+
+en: Who is most likely to get lost even with the GPS on?
+pt: Quem é o mais provável de perder-se mesmo com o GPS ligado?
+es: ¿Quién es más probable que se pierda incluso con el GPS puesto?
+
+en: Who is most likely to cry at a TV advert?
+pt: Quem é o mais provável de chorar com um anúncio na televisão?
+es: ¿Quién es más probable que llore con un anuncio de la tele?
+
+en: Who is most likely to organise the group holiday?
+pt: Quem é o mais provável de organizar as férias do grupo?
+es: ¿Quién es más probable que organice las vacaciones del grupo?
+
+en: Who is most likely to forget where they parked the car?
+pt: Quem é o mais provável de esquecer-se de onde deixou o carro?
+es: ¿Quién es más probable que olvide dónde ha aparcado el coche?
+
+en: Who is most likely to still keep their childhood teddy?
+pt: Quem é o mais provável de ainda guardar o peluche de infância?
+es: ¿Quién es más probable que todavía guarde su peluche de la infancia?
+
+en: Who is most likely to order the same dish at every restaurant?
+pt: Quem é o mais provável de pedir sempre o mesmo prato em qualquer restaurante?
+es: ¿Quién es más probable que pida siempre el mismo plato en cualquier restaurante?
+
+en: Who is most likely to start a new hobby and give it up within a week?
+pt: Quem é o mais provável de começar um passatempo novo e desistir numa semana?
+es: ¿Quién es más probable que empiece un hobby nuevo y lo deje en una semana?
+
+en: Who is most likely to sing in the shower at the top of their lungs?
+pt: Quem é o mais provável de cantar no duche a plenos pulmões?
+es: ¿Quién es más probable que cante en la ducha a pleno pulmón?
+
+en: Who is most likely to always have their phone on 1% battery?
+pt: Quem é o mais provável de andar sempre com o telemóvel a 1% de bateria?
+es: ¿Quién es más probable que lleve siempre el móvil al 1% de batería?
+
+en: Who is most likely to read the last page of a book first?
+pt: Quem é o mais provável de ler a última página de um livro antes de começar?
+es: ¿Quién es más probable que lea la última página de un libro antes de empezarlo?
+
+en: Who is most likely to have a fun fact about absolutely everything?
+pt: Quem é o mais provável de ter uma curiosidade sobre absolutamente tudo?
+es: ¿Quién es más probable que tenga un dato curioso sobre absolutamente todo?
+
+en: Who is most likely to get to the airport three hours early?
+pt: Quem é o mais provável de chegar ao aeroporto com três horas de antecedência?
+es: ¿Quién es más probable que llegue al aeropuerto con tres horas de antelación?
+
+en: Who is most likely to laugh at their own jokes before finishing them?
+pt: Quem é o mais provável de rir-se das próprias piadas antes de as acabar?
+es: ¿Quién es más probable que se ría de sus propios chistes antes de terminarlos?
+
+en: Who is most likely to remember everyone's birthday?
+pt: Quem é o mais provável de lembrar-se dos anos de toda a gente?
+es: ¿Quién es más probable que se acuerde del cumpleaños de todo el mundo?
+
+en: Who is most likely to have cereal for dinner?
+pt: Quem é o mais provável de jantar cereais?
+es: ¿Quién es más probable que cene cereales?
+
+en: Who is most likely to always have snacks in their bag?
+pt: Quem é o mais provável de levar sempre alguma coisa para petiscar na mala?
+es: ¿Quién es más probable que lleve siempre algo de picar en el bolso?
+
+en: Who is most likely to answer the phone in the middle of a film?
+pt: Quem é o mais provável de atender o telemóvel a meio de um filme?
+es: ¿Quién es más probable que conteste al móvil en mitad de una película?
+
+en: Who is most likely to win a pub quiz without anyone's help?
+pt: Quem é o mais provável de ganhar um quiz sem a ajuda de ninguém?
+es: ¿Quién es más probable que gane un concurso de preguntas sin ayuda de nadie?
+
+en: Who is most likely to wear socks with sandals?
+pt: Quem é o mais provável de usar meias com sandálias?
+es: ¿Quién es más probable que lleve calcetines con sandalias?
+
+en: Who is most likely to make a playlist for every occasion?
+pt: Quem é o mais provável de fazer uma playlist para cada ocasião?
+es: ¿Quién es más probable que haga una lista de reproducción para cada ocasión?
+
+en: Who is most likely to be the first person on the dance floor?
+pt: Quem é o mais provável de ser a primeira pessoa a ir para a pista de dança?
+es: ¿Quién es más probable que sea la primera persona en salir a la pista de baile?
+
+en: Who is most likely to spend an hour choosing what to watch on Netflix?
+pt: Quem é o mais provável de passar uma hora a escolher o que ver na Netflix?
+es: ¿Quién es más probable que pase una hora eligiendo qué ver en Netflix?
+
+en: Who is most likely to still use a paper diary?
+pt: Quem é o mais provável de ainda usar uma agenda de papel?
+es: ¿Quién es más probable que todavía use una agenda de papel?
+
+en: Who is most likely to reply “ok” to a really long message?
+pt: Quem é o mais provável de responder «ok» a uma mensagem enorme?
+es: ¿Quién es más probable que conteste «vale» a un mensaje larguísimo?
+
+en: Who is most likely to have the tidiest desk at work?
+pt: Quem é o mais provável de ter a secretária mais arrumada do escritório?
+es: ¿Quién es más probable que tenga el escritorio más ordenado de la oficina?
+
+en: Who is most likely to talk to animals in a baby voice?
+pt: Quem é o mais provável de falar com os animais com voz de bebé?
+es: ¿Quién es más probable que hable a los animales con voz de bebé?
+
+en: Who is most likely to find a bargain at a flea market?
+pt: Quem é o mais provável de encontrar uma pechincha na feira da ladra?
+es: ¿Quién es más probable que encuentre una ganga en el rastro?
+
+en: Who is most likely to bring a homemade cake to work?
+pt: Quem é o mais provável de levar um bolo caseiro para o trabalho?
+es: ¿Quién es más probable que lleve un bizcocho casero al trabajo?
+
+en: Who is most likely to go for a run at six in the morning?
+pt: Quem é o mais provável de ir correr às seis da manhã?
+es: ¿Quién es más probable que salga a correr a las seis de la mañana?
+
+en: Who is most likely to know the name of every neighbour?
+pt: Quem é o mais provável de saber o nome de todos os vizinhos?
+es: ¿Quién es más probable que sepa el nombre de todos los vecinos?
+
+en: Who is most likely to lose their keys inside their own home?
+pt: Quem é o mais provável de perder as chaves dentro de casa?
+es: ¿Quién es más probable que pierda las llaves dentro de su propia casa?
+
+en: Who is most likely to drink five coffees a day?
+pt: Quem é o mais provável de beber cinco cafés por dia?
+es: ¿Quién es más probable que se tome cinco cafés al día?
+
+en: Who is most likely to go to bed before ten on a Saturday night?
+pt: Quem é o mais provável de deitar-se antes das dez num sábado à noite?
+es: ¿Quién es más probable que se acueste antes de las diez un sábado por la noche?
+
+en: Who is most likely to read the instructions before building flat-pack furniture?
+pt: Quem é o mais provável de ler o manual antes de montar um móvel?
+es: ¿Quién es más probable que lea las instrucciones antes de montar un mueble?
+
+en: Who is most likely to collect something really unusual?
+pt: Quem é o mais provável de colecionar uma coisa muito invulgar?
+es: ¿Quién es más probable que coleccione algo muy poco común?
+
+en: Who is most likely to watch the same series five times?
+pt: Quem é o mais provável de ver a mesma série cinco vezes?
+es: ¿Quién es más probable que vea la misma serie cinco veces?
+
+en: Who is most likely to take a jacket in summer, just in case?
+pt: Quem é o mais provável de levar um casaco no verão, só por precaução?
+es: ¿Quién es más probable que lleve una chaqueta en verano, por si acaso?
+
+en: Who is most likely to start their Christmas shopping in August?
+pt: Quem é o mais provável de começar as compras de Natal em agosto?
+es: ¿Quién es más probable que empiece las compras de Navidad en agosto?
+
+en: Who is most likely to ask the waiter for a recommendation and then order something else?
+pt: Quem é o mais provável de pedir uma sugestão ao empregado e depois escolher outra coisa?
+es: ¿Quién es más probable que pida una recomendación al camarero y luego elija otra cosa?
+
+en: Who is most likely to have a nickname for everyone?
+pt: Quem é o mais provável de ter uma alcunha para toda a gente?
+es: ¿Quién es más probable que tenga un mote para todo el mundo?
+
+en: Who is most likely to strike up a friendship with a stranger on a train?
+pt: Quem é o mais provável de fazer amizade com um desconhecido no comboio?
+es: ¿Quién es más probable que entable amistad con un desconocido en el tren?
+
+en: Who is most likely to win every board game?
+pt: Quem é o mais provável de ganhar sempre aos jogos de tabuleiro?
+es: ¿Quién es más probable que gane siempre a los juegos de mesa?
+
+en: Who is most likely to take a friendly game far too seriously?
+pt: Quem é o mais provável de levar um jogo entre amigos demasiado a sério?
+es: ¿Quién es más probable que se tome demasiado en serio un juego entre amigos?
+
+en: Who is most likely to know the best restaurant in any town?
+pt: Quem é o mais provável de conhecer o melhor restaurante de qualquer cidade?
+es: ¿Quién es más probable que conozca el mejor restaurante de cualquier ciudad?
+
+en: Who is most likely to leave the washing in the machine for days?
+pt: Quem é o mais provável de deixar a roupa na máquina durante dias?
+es: ¿Quién es más probable que deje la ropa en la lavadora durante días?
+
+en: Who is most likely to go to the supermarket and forget what they went for?
+pt: Quem é o mais provável de ir ao supermercado e esquecer-se do que ia comprar?
+es: ¿Quién es más probable que vaya al súper y se olvide de a qué iba?
+
+en: Who is most likely to have hundreds of unread emails?
+pt: Quem é o mais provável de ter centenas de emails por ler?
+es: ¿Quién es más probable que tenga cientos de correos sin leer?
+
+en: Who is most likely to keep calm in a traffic jam?
+pt: Quem é o mais provável de manter a calma num engarrafamento?
+es: ¿Quién es más probable que mantenga la calma en un atasco?
+
+en: Who is most likely to take a selfie at every monument?
+pt: Quem é o mais provável de tirar uma selfie em todos os monumentos?
+es: ¿Quién es más probable que se haga un selfi en cada monumento?
+
+en: Who is most likely to plan their day in a spreadsheet?
+pt: Quem é o mais provável de planear o dia numa folha de Excel?
+es: ¿Quién es más probable que planifique el día en una hoja de Excel?
+
+en: Who is most likely to say “five more minutes” and take an hour?
+pt: Quem é o mais provável de dizer «só mais cinco minutos» e demorar uma hora?
+es: ¿Quién es más probable que diga «cinco minutitos más» y tarde una hora?
+
+en: Who is most likely to have a favourite mug nobody else may use?
+pt: Quem é o mais provável de ter uma caneca preferida que mais ninguém pode usar?
+es: ¿Quién es más probable que tenga una taza favorita que nadie más puede usar?
+
+en: Who is most likely to eat pudding before the main course?
+pt: Quem é o mais provável de comer a sobremesa antes do prato principal?
+es: ¿Quién es más probable que se coma el postre antes del plato principal?
+
+en: Who is most likely to hum without noticing?
+pt: Quem é o mais provável de cantarolar sem dar por isso?
+es: ¿Quién es más probable que tararee sin darse cuenta?
+
+en: Who is most likely to keep a daily streak on a language app for a whole year?
+pt: Quem é o mais provável de manter a sequência diária na aplicação de línguas durante um ano?
+es: ¿Quién es más probable que mantenga la racha diaria en la app de idiomas durante un año entero?
+
+en: Who is most likely to bring a book to a party?
+pt: Quem é o mais provável de levar um livro para uma festa?
+es: ¿Quién es más probable que lleve un libro a una fiesta?
+
+en: Who is most likely to know every keyboard shortcut?
+pt: Quem é o mais provável de saber todos os atalhos de teclado?
+es: ¿Quién es más probable que se sepa todos los atajos de teclado?
+
+en: Who is most likely to offer to do the washing-up after dinner?
+pt: Quem é o mais provável de oferecer-se para lavar a loiça depois do jantar?
+es: ¿Quién es más probable que se ofrezca a fregar los platos después de cenar?
+
+en: Who is most likely to always carry a spare charger to lend?
+pt: Quem é o mais provável de ter sempre um carregador extra para emprestar?
+es: ¿Quién es más probable que lleve siempre un cargador de sobra para prestar?
+
+en: Who is most likely to always choose the music in the car?
+pt: Quem é o mais provável de escolher sempre a música no carro?
+es: ¿Quién es más probable que elija siempre la música en el coche?
+
+en: Who is most likely to walk everywhere instead of taking the bus?
+pt: Quem é o mais provável de ir a pé para todo o lado em vez de apanhar o autocarro?
+es: ¿Quién es más probable que vaya andando a todas partes en vez de coger el autobús?
+
+en: Who is most likely to wave back at someone who was waving at somebody else?
+pt: Quem é o mais provável de acenar a alguém que estava a acenar a outra pessoa?
+es: ¿Quién es más probable que devuelva el saludo a alguien que saludaba a otra persona?
+
+en: Who is most likely to go back home to check the hob is off?
+pt: Quem é o mais provável de voltar a casa para ver se desligou o fogão?
+es: ¿Quién es más probable que vuelva a casa para comprobar si ha apagado el fuego?
+
+en: Who is most likely to have strong opinions on how to make coffee?
+pt: Quem é o mais provável de ter opiniões fortes sobre a melhor forma de fazer café?
+es: ¿Quién es más probable que tenga opiniones firmes sobre cómo se hace el mejor café?
+
+en: Who is most likely to turn up with a present for no reason at all?
+pt: Quem é o mais provável de aparecer com um presente sem motivo nenhum?
+es: ¿Quién es más probable que aparezca con un regalo sin ningún motivo?
+
+en: Who is most likely to still play the games from their childhood?
+pt: Quem é o mais provável de ainda jogar os jogos da infância?
+es: ¿Quién es más probable que siga jugando a los juegos de su infancia?
+
+en: Who is most likely to take the stairs to avoid small talk in the lift?
+pt: Quem é o mais provável de ir pelas escadas para evitar conversa de circunstância no elevador?
+es: ¿Quién es más probable que suba por las escaleras para no tener que hablar en el ascensor?
+
+en: Who is most likely to take all the group photos on holiday?
+pt: Quem é o mais provável de tirar todas as fotografias do grupo nas férias?
+es: ¿Quién es más probable que haga todas las fotos del grupo en las vacaciones?
+
+en: Who is most likely to say hello to the dog before its owner?
+pt: Quem é o mais provável de cumprimentar o cão antes do dono?
+es: ¿Quién es más probable que salude al perro antes que a su dueño?
+
+en: Who is most likely to know the weather forecast for the whole week?
+pt: Quem é o mais provável de saber a previsão do tempo para a semana inteira?
+es: ¿Quién es más probable que se sepa la previsión del tiempo de toda la semana?
+
+en: Who is most likely to send voice messages that last five minutes?
+pt: Quem é o mais provável de mandar áudios de cinco minutos?
+es: ¿Quién es más probable que mande audios de cinco minutos?
